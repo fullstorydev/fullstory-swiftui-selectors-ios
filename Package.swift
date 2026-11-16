@@ -23,14 +23,14 @@ let package = Package(
     ],
     dependencies: [
         // FSSwiftUISelectors is built against a specific FullStory build and the two are released in
-        // lockstep, so this is pinned rather than ranged: selectors 1.76.1 requires FullStory 1.76.1.
-        .package(url: "https://github.com/fullstorydev/fullstory-swift-package-ios", exact: "1.76.1"),
+        // lockstep, so this is pinned rather than ranged: selectors 1.76.2 requires FullStory 1.76.2.
+        .package(url: "https://github.com/fullstorydev/fullstory-swift-package-ios", exact: "1.76.2"),
     ],
     targets: [
         .binaryTarget(
             name: "FSSwiftUISelectors",
-            url: "https://ios-releases.fullstory.com/fullstory-swiftui-selectors-1.76.1-xcframework.zip",
-            checksum: "4037ee7d8258de388006b67d277d233dc6c03317032c4e9fbb94f5abe3cb436a"
+            url: "https://ios-releases.fullstory.com/fullstory-swiftui-selectors-1.76.2-xcframework.zip",
+            checksum: "195462c7cdf38c4fb7a8cb01a9fdc9b376378e3167bd8768ebc44b8ee207fb94"
         ),
         // Carries the FullStory dependency for the binary target above, which cannot declare
         // dependencies of its own. Contains no code.
